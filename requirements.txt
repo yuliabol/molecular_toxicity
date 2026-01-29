@@ -1,0 +1,9 @@
+rdkit
+streamlit
+streamlit-ketcher
+umap-learn
+scikit-learn
+numpy
+plotly
+numba
+xgboost

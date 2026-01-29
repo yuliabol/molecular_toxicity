@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# Data and Models (Large files)
+data/*.joblib
+data/*.pkl
+data/*.npy
+data/training_data.csv
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
