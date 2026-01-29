@@ -1,4 +1,4 @@
-# CardioTox Optimizer
+# Prediction of Molecular Toxicity
 
 A machine learning-powered web application for predicting cardiotoxicity risk of molecules and exploring their chemical space.
 
